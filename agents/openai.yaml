@@ -1,0 +1,7 @@
+interface:
+  display_name: "Project Orchestrator"
+  short_description: "Deep repo understanding, detailed planning, controlled implementation, revision logs, and session handoff."
+  brand_color: "#2563EB"
+  default_prompt: "Use this skill to read the repository, build knowledge files, write or revise a detailed plan, and only implement after an explicit coding instruction."
+policy:
+  allow_implicit_invocation: false
